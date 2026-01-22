@@ -1,1 +1,86 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+/* =========================
+   CSS RESET / BASE STYLES
+   ========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background-color: #f5f6fa;
+  color: #333;
+}
+
+/* =========================
+   COMMON LAYOUT HELPERS
+   ========================= */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* =========================
+   LINKS & BUTTONS
+   ========================= */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* =========================
+   HEADINGS
+   ========================= */
+h1, h2, h3, h4, h5, h6 {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* =========================
+   RESPONSIVE TYPOGRAPHY
+   ========================= */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+}
+
+
+
+app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+:root {
+  --primary: #1976d2;
+  --secondary: #424242;
+  --accent: #ff9800;
+  --bg-light: #f5f6fa;
+  --text-dark: #333;
+}
+
+
+body {
+  font-family: 'Inter', sans-serif;
+}
